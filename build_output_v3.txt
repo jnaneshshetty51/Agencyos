@@ -1,0 +1,397 @@
+
+> agencyos@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.10
+   - Environments: .env
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 3.3s
+   Linting and checking validity of types ...
+
+Failed to compile.
+
+./app/api/invoices/[id]/pdf/route.tsx
+252:15  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+253:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+254:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+255:20  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+256:11  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+257:11  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+258:11  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+259:18  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+265:19  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+266:15  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+267:17  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+280:19  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+281:39  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+311:25  Warning: Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images.  jsx-a11y/alt-text
+467:33  Warning: Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images.  jsx-a11y/alt-text
+551:52  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/invoices/[id]/route.ts
+29:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+74:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+161:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/api/invoices/route.ts
+5:10  Warning: 'generateInvoiceNumber' is defined but never used.  @typescript-eslint/no-unused-vars
+54:29  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+109:29  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/issues/[id]/route.ts
+60:18  Warning: 'e' is defined but never used.  @typescript-eslint/no-unused-vars
+65:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/issues/route.ts
+20:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/messages/route.ts
+18:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/milestones/route.ts
+33:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/api/opportunities/[id]/convert/route.ts
+61:39  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+64:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+65:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+66:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+67:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+68:18  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+85:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/opportunities/[id]/quotations/route.ts
+34:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+100:46  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/opportunities/[id]/route.ts
+163:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/opportunities/route.ts
+19:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+107:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/opportunities/stats/route.ts
+18:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/projects/[id]/billing/route.ts
+5:10  Warning: 'Prisma' is defined but never used.  @typescript-eslint/no-unused-vars
+16:24  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+31:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+32:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+36:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+37:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/projects/[id]/route.ts
+28:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+50:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/api/projects/route.ts
+17:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+86:26  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+109:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+138:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/quotations/[id]/pdf/route.tsx
+189:66  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+189:81  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+201:25  Warning: Image elements must have an alt prop, either with meaningful text, or an empty string for decorative images.  jsx-a11y/alt-text
+246:49  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+370:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/quotations/[id]/route.ts
+37:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+86:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+117:46  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+135:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/quotations/[id]/send/route.ts
+48:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/settings/route.ts
+6:27  Warning: 'req' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/api/updates/[id]/route.ts
+113:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/updates/route.ts
+18:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/user/activity/route.ts
+19:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/api/users/[id]/route.ts
+73:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/work/[id]/route.ts
+114:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/api/work/route.ts
+19:22  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/activity/page.tsx
+5:23  Warning: 'ArrowRight' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/billing/[invoiceId]/preview/page.tsx
+4:10  Warning: 'Table' is defined but never used.  @typescript-eslint/no-unused-vars
+4:17  Warning: 'TableBody' is defined but never used.  @typescript-eslint/no-unused-vars
+4:28  Warning: 'TableCell' is defined but never used.  @typescript-eslint/no-unused-vars
+4:39  Warning: 'TableHead' is defined but never used.  @typescript-eslint/no-unused-vars
+4:50  Warning: 'TableHeader' is defined but never used.  @typescript-eslint/no-unused-vars
+4:63  Warning: 'TableRow' is defined but never used.  @typescript-eslint/no-unused-vars
+24:19  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+25:18  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+265:37  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+265:53  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+276:37  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+312:37  Error: Comments inside children section of tag should be placed inside braces  react/jsx-no-comment-textnodes
+
+./app/dashboard/billing/page.tsx
+5:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+7:10  Warning: 'Input' is defined but never used.  @typescript-eslint/no-unused-vars
+11:10  Warning: 'Download' is defined but never used.  @typescript-eslint/no-unused-vars
+11:20  Warning: 'Eye' is defined but never used.  @typescript-eslint/no-unused-vars
+11:25  Warning: 'FileText' is defined but never used.  @typescript-eslint/no-unused-vars
+21:19  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+38:8  Warning: React Hook useEffect has a missing dependency: 'fetchInvoices'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+45:8  Warning: React Hook useEffect has a missing dependency: 'fetchInvoices'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+54:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+191:57  Warning: 'idx' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/help/page.tsx
+4:10  Warning: 'HelpCircle' is defined but never used.  @typescript-eslint/no-unused-vars
+4:22  Warning: 'FileText' is defined but never used.  @typescript-eslint/no-unused-vars
+4:32  Warning: 'CheckSquare' is defined but never used.  @typescript-eslint/no-unused-vars
+4:45  Warning: 'Clock' is defined but never used.  @typescript-eslint/no-unused-vars
+4:52  Warning: 'Shield' is defined but never used.  @typescript-eslint/no-unused-vars
+4:60  Warning: 'ArrowRight' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/intake/[id]/page.tsx
+16:21  Warning: 'Save' is defined but never used.  @typescript-eslint/no-unused-vars
+38:19  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+49:27  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+91:46  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+97:8  Warning: React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+160:23  Warning: 'result' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+173:55  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+381:11  Warning: 'showQualifiedFields' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/intake/page.tsx
+70:8  Warning: React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/dashboard/invoices/[id]/page.tsx
+6:37  Warning: 'CreditCard' is defined but never used.  @typescript-eslint/no-unused-vars
+6:77  Warning: 'Clock' is defined but never used.  @typescript-eslint/no-unused-vars
+8:5  Warning: 'Table' is defined but never used.  @typescript-eslint/no-unused-vars
+9:5  Warning: 'TableBody' is defined but never used.  @typescript-eslint/no-unused-vars
+10:5  Warning: 'TableCell' is defined but never used.  @typescript-eslint/no-unused-vars
+11:5  Warning: 'TableHead' is defined but never used.  @typescript-eslint/no-unused-vars
+12:5  Warning: 'TableHeader' is defined but never used.  @typescript-eslint/no-unused-vars
+13:5  Warning: 'TableRow' is defined but never used.  @typescript-eslint/no-unused-vars
+26:44  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+31:8  Warning: React Hook useEffect has a missing dependency: 'fetchInvoice'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+89:11  Warning: 'getStatusStyle' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+240:59  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/invoices/new/page.tsx
+8:35  Warning: 'ChevronDown' is defined but never used.  @typescript-eslint/no-unused-vars
+8:48  Warning: 'Activity' is defined but never used.  @typescript-eslint/no-unused-vars
+10:5  Warning: 'Table' is defined but never used.  @typescript-eslint/no-unused-vars
+11:5  Warning: 'TableBody' is defined but never used.  @typescript-eslint/no-unused-vars
+12:5  Warning: 'TableCell' is defined but never used.  @typescript-eslint/no-unused-vars
+13:5  Warning: 'TableHead' is defined but never used.  @typescript-eslint/no-unused-vars
+14:5  Warning: 'TableHeader' is defined but never used.  @typescript-eslint/no-unused-vars
+15:5  Warning: 'TableRow' is defined but never used.  @typescript-eslint/no-unused-vars
+24:34  Warning: 'InvoiceItemInput' is defined but never used.  @typescript-eslint/no-unused-vars
+47:46  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+48:56  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+69:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+119:73  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+222:77  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/issues/page.tsx
+23:32  Warning: 'Pencil' is defined but never used.  @typescript-eslint/no-unused-vars
+23:40  Warning: 'Trash2' is defined but never used.  @typescript-eslint/no-unused-vars
+69:12  Warning: 'workItems' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+70:12  Warning: 'projects' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+74:28  Warning: 'setSeverityFilter' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+90:8  Warning: React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+289:121  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+302:121  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/messages/page.tsx
+5:10  Warning: 'Input' is defined but never used.  @typescript-eslint/no-unused-vars
+7:10  Warning: 'Send' is defined but never used.  @typescript-eslint/no-unused-vars
+9:10  Warning: 'FocusArea' is defined but never used.  @typescript-eslint/no-unused-vars
+10:10  Warning: 'MetricSummary' is defined but never used.  @typescript-eslint/no-unused-vars
+53:8  Warning: React Hook useEffect has a missing dependency: 'fetchMessages'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+231:64  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/notifications/page.tsx
+3:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+5:10  Warning: 'AlertCircle' is defined but never used.  @typescript-eslint/no-unused-vars
+5:23  Warning: 'Clock' is defined but never used.  @typescript-eslint/no-unused-vars
+5:30  Warning: 'Bell' is defined but never used.  @typescript-eslint/no-unused-vars
+26:26  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+27:25  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+28:25  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/profile/page.tsx
+4:10  Warning: 'Fingerprint' is defined but never used.  @typescript-eslint/no-unused-vars
+4:31  Warning: 'Briefcase' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/projects/[id]/page.tsx
+2:21  Warning: 'FileText' is defined but never used.  @typescript-eslint/no-unused-vars
+2:31  Warning: 'Target' is defined but never used.  @typescript-eslint/no-unused-vars
+2:39  Warning: 'Shield' is defined but never used.  @typescript-eslint/no-unused-vars
+2:47  Warning: 'Users' is defined but never used.  @typescript-eslint/no-unused-vars
+145:37  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+145:105  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./app/dashboard/projects/new/page.tsx
+9:10  Warning: 'Card' is defined but never used.  @typescript-eslint/no-unused-vars
+9:16  Warning: 'CardContent' is defined but never used.  @typescript-eslint/no-unused-vars
+9:29  Warning: 'CardHeader' is defined but never used.  @typescript-eslint/no-unused-vars
+9:41  Warning: 'CardTitle' is defined but never used.  @typescript-eslint/no-unused-vars
+9:52  Warning: 'CardDescription' is defined but never used.  @typescript-eslint/no-unused-vars
+12:43  Warning: 'LinkIcon' is defined but never used.  @typescript-eslint/no-unused-vars
+12:53  Warning: 'Loader2' is defined but never used.  @typescript-eslint/no-unused-vars
+28:52  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+29:56  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+30:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+50:8  Warning: React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+82:53  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+85:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+110:25  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/projects/page.tsx
+65:52  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+71:63  Error: Comments inside children section of tag should be placed inside braces  react/jsx-no-comment-textnodes
+
+./app/dashboard/quotations/[id]/page.tsx
+19:48  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+23:8  Warning: React Hook useEffect has a missing dependency: 'fetchQuotation'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+179:61  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/quotations/new/page.tsx
+8:35  Warning: 'Save' is defined but never used.  @typescript-eslint/no-unused-vars
+9:36  Warning: 'QuotationItemInput' is defined but never used.  @typescript-eslint/no-unused-vars
+49:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+79:75  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/settings/page.tsx
+8:10  Warning: 'Select' is defined but never used.  @typescript-eslint/no-unused-vars
+8:18  Warning: 'SelectContent' is defined but never used.  @typescript-eslint/no-unused-vars
+8:33  Warning: 'SelectItem' is defined but never used.  @typescript-eslint/no-unused-vars
+8:45  Warning: 'SelectTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+8:60  Warning: 'SelectValue' is defined but never used.  @typescript-eslint/no-unused-vars
+10:10  Warning: 'Save' is defined but never used.  @typescript-eslint/no-unused-vars
+10:16  Warning: 'Shield' is defined but never used.  @typescript-eslint/no-unused-vars
+10:24  Warning: 'CreditCard' is defined but never used.  @typescript-eslint/no-unused-vars
+10:36  Warning: 'Building' is defined but never used.  @typescript-eslint/no-unused-vars
+10:46  Warning: 'Bell' is defined but never used.  @typescript-eslint/no-unused-vars
+20:46  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+57:8  Warning: React Hook useEffect has a missing dependency: 'fetchSettings'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+64:36  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+95:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+102:49  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+103:28  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+106:71  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+107:28  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/dashboard/status/page.tsx
+20:14  Warning: 'e' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/structure/page.tsx
+14:5  Warning: 'DialogTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+17:5  Warning: 'DropdownMenu' is defined but never used.  @typescript-eslint/no-unused-vars
+18:5  Warning: 'DropdownMenuContent' is defined but never used.  @typescript-eslint/no-unused-vars
+19:5  Warning: 'DropdownMenuItem' is defined but never used.  @typescript-eslint/no-unused-vars
+20:5  Warning: 'DropdownMenuTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+22:16  Warning: 'MoreHorizontal' is defined but never used.  @typescript-eslint/no-unused-vars
+22:48  Warning: 'ArrowRight' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/updates/page.tsx
+8:5  Warning: 'DropdownMenu' is defined but never used.  @typescript-eslint/no-unused-vars
+9:5  Warning: 'DropdownMenuContent' is defined but never used.  @typescript-eslint/no-unused-vars
+10:5  Warning: 'DropdownMenuItem' is defined but never used.  @typescript-eslint/no-unused-vars
+11:5  Warning: 'DropdownMenuTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/users/page.tsx
+10:10  Warning: 'Select' is defined but never used.  @typescript-eslint/no-unused-vars
+10:18  Warning: 'SelectContent' is defined but never used.  @typescript-eslint/no-unused-vars
+10:33  Warning: 'SelectItem' is defined but never used.  @typescript-eslint/no-unused-vars
+10:45  Warning: 'SelectTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+10:60  Warning: 'SelectValue' is defined but never used.  @typescript-eslint/no-unused-vars
+12:10  Warning: 'Loader2' is defined but never used.  @typescript-eslint/no-unused-vars
+12:33  Warning: 'UserCog' is defined but never used.  @typescript-eslint/no-unused-vars
+23:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+24:40  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+25:52  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+34:52  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+41:8  Warning: React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+86:21  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+93:35  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+115:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/work/page.tsx
+115:43  Warning: 'isDueToday' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+158:80  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./app/login/page.tsx
+43:18  Warning: 'err' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/invoices/mark-paid-dialog.tsx
+4:10  Warning: 'format' is defined but never used.  @typescript-eslint/no-unused-vars
+5:10  Warning: 'CalendarIcon' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/projects/billing-actions.tsx
+61:18  Warning: 'e' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/projects/create-invoice-dialog.tsx
+4:79  Warning: 'DialogTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+8:10  Warning: 'Select' is defined but never used.  @typescript-eslint/no-unused-vars
+8:18  Warning: 'SelectContent' is defined but never used.  @typescript-eslint/no-unused-vars
+8:33  Warning: 'SelectItem' is defined but never used.  @typescript-eslint/no-unused-vars
+8:45  Warning: 'SelectTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+8:60  Warning: 'SelectValue' is defined but never used.  @typescript-eslint/no-unused-vars
+106:25  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./components/projects/risk-dependency-manager.tsx
+10:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+12:10  Warning: 'format' is defined but never used.  @typescript-eslint/no-unused-vars
+12:18  Warning: 'differenceInDays' is defined but never used.  @typescript-eslint/no-unused-vars
+59:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+86:61  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./components/projects/scope-change-manager.tsx
+44:8  Warning: React Hook useEffect has a missing dependency: 'fetchChanges'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+53:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+84:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/projects/template-selector.tsx
+40:18  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/rbac/permission-matrix.tsx
+6:10  Warning: 'Dialog' is defined but never used.  @typescript-eslint/no-unused-vars
+6:18  Warning: 'DialogContent' is defined but never used.  @typescript-eslint/no-unused-vars
+6:33  Warning: 'DialogDescription' is defined but never used.  @typescript-eslint/no-unused-vars
+6:52  Warning: 'DialogHeader' is defined but never used.  @typescript-eslint/no-unused-vars
+6:66  Warning: 'DialogTitle' is defined but never used.  @typescript-eslint/no-unused-vars
+6:79  Warning: 'DialogTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+28:44  Warning: 'open' is defined but never used.  @typescript-eslint/no-unused-vars
+81:18  Warning: 'e' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/rbac/user-permission-matrix.tsx
+37:8  Warning: React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+62:27  Warning: 'roleRes' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+68:53  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+71:78  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+77:69  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+105:18  Warning: 'e' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/work/work-dialog.tsx
+7:10  Warning: 'Textarea' is defined but never used.  @typescript-eslint/no-unused-vars
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
